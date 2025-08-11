@@ -1,0 +1,14 @@
+helpdesk_gnn_llm/
+├── configs/
+│   └── model_config.yaml       
+├── data/
+│   ├── raw/                    
+│   └── processed/              
+├── models/
+│   ├── gnn_encoder.py          
+│   ├── fusion_module.py       
+│   └── llm_predictor.py      
+├── utils/
+│   ├── data_loader.py         
+│   └── text_processor.py      
+└── train_predict.py           
